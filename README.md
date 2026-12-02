@@ -1,16 +1,17 @@
-## Hi there 👋
+## Research
 
-<!--
-**prinwinter/prinwinter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Repository | Paper |
+| :--- | :--- |
+| [cope](https://github.com/prinwinter/cope) | Efficient LLM collaboration via planning (TMLR) |
+| [clipfusion](https://github.com/prinwinter/clipfusion) | CLIP meets Diffusion: A synergistic approach to anomaly detection (TMLR) |
+| [guided-stop-gradient](https://github.com/prinwinter/guided-stop-gradient) | Implicit contrastive representation learning with guided stop-gradient (NeurIPS) |
+| [balanced-contrastive-loss](https://github.com/prinwinter/balanced-contrastive-loss) | Understanding self-supervised contrastive learning through supervised objectives (TMLR) |
 
-Here are some ideas to get you started:
+## Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Repository | Description |
+| :--- | :--- |
+| [arxiv-email-alert](https://github.com/prinwinter/arxiv-email-alert) | Automated arXiv paper alerts with filtering and email notifications |
+| [agent-notifier](https://github.com/prinwinter/agent-notifier) | Sound notifications when Claude Code or Codex needs your attention |
+| [3d-viewer](https://github.com/prinwinter/3d-viewer) | Browser-based 3D viewer |
+| [decision-model-explorer](https://github.com/prinwinter/decision-model-explorer) | Browser-based decision model explorer |

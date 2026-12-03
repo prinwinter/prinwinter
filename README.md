@@ -1,4 +1,4 @@
-## Official Implementations
+## Research
 
 | Repository | Paper |
 | :--- | :--- |

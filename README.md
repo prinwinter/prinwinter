@@ -1,4 +1,4 @@
-Hello! I'm interested in applied AI. Here are some of my work.
+Hello! I'm interested in the fundamentals and applications of AI. Here are some of my work.
 
 ## Research
 

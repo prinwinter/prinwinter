@@ -1,4 +1,4 @@
-Hello! Here are some of my work.
+Hello! I'm interested in applied AI. Here are some of my work.
 
 ## Research
 

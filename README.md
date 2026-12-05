@@ -1,4 +1,4 @@
-Hello! Here are some of my research projects and tools.
+Hello! Here are some of my work.
 
 ## Research
 

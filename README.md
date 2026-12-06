@@ -9,6 +9,7 @@ Hello! I'm interested in the fundamentals and applications of AI. Here are some 
 
 ## Tools
 
+- [rag-pipeline](https://github.com/prinwinter/rag-pipeline?utm_source=chatgpt.com) — A tool for understanding and exploring the RAG pipeline. ([App](https://prinwinter.github.io/rag-pipeline/))
 - [decision-model-explorer](https://github.com/prinwinter/decision-model-explorer) — Browser-based decision model explorer ([App](https://prinwinter.github.io/decision-model-explorer/))
 - [rh-proof-map](https://github.com/prinwinter/rh-proof-map) — A top-down map of the Riemann hypothesis proof. ([App](https://prinwinter.github.io/rh-proof-map/))
 - [3d-viewer](https://github.com/prinwinter/3d-viewer) — Browser-based 3D viewer ([App](https://prinwinter.github.io/3d-viewer/))

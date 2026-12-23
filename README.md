@@ -9,9 +9,12 @@ Hello! I'm interested in the fundamentals and applications of AI. Here are some 
 
 ## Tools
 
-- [rag-pipeline](https://github.com/prinwinter/rag-pipeline?utm_source=chatgpt.com) — A tool for understanding and exploring the RAG pipeline. ([App](https://prinwinter.github.io/rag-pipeline/))
-- [decision-model-explorer](https://github.com/prinwinter/decision-model-explorer) — Browser-based decision model explorer ([App](https://prinwinter.github.io/decision-model-explorer/))
-- [rh-proof-map](https://github.com/prinwinter/rh-proof-map) — A top-down map of the Riemann hypothesis proof. ([App](https://prinwinter.github.io/rh-proof-map/))
-- [3d-viewer](https://github.com/prinwinter/3d-viewer) — Browser-based 3D viewer ([App](https://prinwinter.github.io/3d-viewer/))
-- [agent-notifier](https://github.com/prinwinter/agent-notifier) — Sound notifications when Claude Code or Codex needs your attention ([Marketplace](https://marketplace.visualstudio.com/items?itemName=prinwinter.agent-notifier))
-- [arxiv-email-alert](https://github.com/prinwinter/arxiv-email-alert) — Automated arXiv paper alerts with filtering and email notifications
+- [rh-proof-map](https://github.com/prinwinter/rh-proof-map) — A top-down map for navigating the Riemann hypothesis proof. ([App](https://prinwinter.github.io/rh-proof-map/))
+- [3d-viewer](https://github.com/prinwinter/3d-viewer) — A browser-based viewer for 3D content. ([App](https://prinwinter.github.io/3d-viewer/))
+- [agent-notifier](https://github.com/prinwinter/agent-notifier) — A sound notifier for Claude Code and Codex when they need your attention. ([Marketplace](https://marketplace.visualstudio.com/items?itemName=prinwinter.agent-notifier))
+- [arxiv-email-alert](https://github.com/prinwinter/arxiv-email-alert) — An automated alert tool for arXiv papers, with filtering and email notifications.
+
+## Explainers
+
+- [rag](https://github.com/prinwinter/rag) — An explainer for understanding RAG. ([App](https://prinwinter.github.io/rag/))
+- [decision-model](https://github.com/prinwinter/decision-model) — An explainer for understanding decision models. ([App](https://prinwinter.github.io/decision-model/))
